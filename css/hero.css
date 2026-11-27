@@ -1,5 +1,6 @@
 .hero {
   background: #2e2f42;
+  padding: 188px 0;
 }
 .hero__title {
   font-weight: 700;
@@ -8,7 +9,17 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #fff;
+  width: 496px;
+  max-width: 496px;
+  margin: 0 auto;
+  margin-bottom: 48px;
 }
 .hero__button {
   background: #4d5ae5;
+  margin: 0 auto;
+  display: block;
+  border-radius: 4px;
+  background: #4d5ae5;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  padding: 16px 32px;
 }

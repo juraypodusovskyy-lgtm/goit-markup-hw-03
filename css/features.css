@@ -1,14 +1,21 @@
 .features {
+  background: #fff;
+  padding: 120px 0;
 }
 .features__title {
 }
 .features__list {
+  display: flex;
+  gap: 24px;
 }
 .features__item {
+  width: calc((100% - 24px * 3) / 4);
 }
 .features__subtitle {
+  margin-bottom: 8px;
 }
 .subtitle {
 }
 .features__desc {
+    
 }

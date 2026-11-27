@@ -1,11 +1,23 @@
 .header {
+  border-bottom: 1px solid #e7e9fc;
+  background: #fff;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+}
+.header a {
+  padding: 24px 0;
 }
 .header .logo {
   color: #2e2f42;
 }
 .header__nav {
+  margin-left: 76px;
 }
 .header__list {
+  display: flex;
+  gap: 40px;
 }
 .header__item {
 }
@@ -19,8 +31,11 @@
   color: #404bbf;
 }
 .header__address {
+  margin-left: auto;
 }
 .header__contacts {
+  display: flex;
+  gap: 40px;
 }
 .header__contact {
 }

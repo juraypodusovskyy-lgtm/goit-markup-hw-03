@@ -1,17 +1,31 @@
 .portfolio {
+  padding: 120px 0;
 }
 .portfolio__title {
+  margin-bottom: 72px;
 }
-.title {
-}
+
 .portfolio__list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 48px;
 }
 .portfolio__list-item {
   background: #fff;
+  width: calc((100% - 24px * 2) / 3);
 }
 .portfolio__img {
 }
+.portfolio-card__content {
+  padding: 32px 16px;
+  width: 100%;
+  border-right: 1px solid #e7e9fc;
+  border-bottom: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+}
 .portfolio__subtitle {
+  margin-bottom: 8px;
 }
 .subtitle {
 }

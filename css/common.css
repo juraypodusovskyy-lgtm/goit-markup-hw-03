@@ -27,7 +27,23 @@ button {
 address {
   font-style: normal;
 }
-
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 1160px;
+  padding: 0 15px;
+  margin: 0 auto;
+  /* border: 1px solid red; */
+}
 .title {
   font-weight: 700;
   font-size: 36px;
@@ -64,4 +80,16 @@ address {
 .button:focus,
 .button:active {
   background: #404bbf;
+}
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
 }

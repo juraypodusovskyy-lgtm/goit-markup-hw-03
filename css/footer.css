@@ -1,9 +1,13 @@
 .footer {
   background: #2e2f42;
+  padding: 100px 0;
 }
 .footer__logo {
   color: #f4f4fd;
+  margin-bottom: 16px;
+  display: block;
 }
 .footer__desc {
   color: #f4f4fd;
+  width: 264px;
 }
