@@ -16,6 +16,7 @@
   width: calc((100% - 24px * 2) / 3);
 }
 .portfolio__img {
+  display: block;
 }
 .portfolio-card__content {
   padding: 32px 16px;
